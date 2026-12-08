@@ -4,7 +4,7 @@
 Author: Syeda Bisma ([@syeda-bisma05](https://github.com/syeda-bisma05))
 
 ## 📌 Project Overview
-This project cleans a messy customer dataset (`customers_messy.csv`, bookings_messy.csv, payments_messy.csv) so that it becomes reliable and ready for analysis. The work follows a simple, clear flow: load → inspect → clean → validate → visualize → export.
+This project cleans a messy customer dataset (`customers_messy.csv`, 'bookings_messy.csv', 'payments_messy.csv') so that it becomes reliable and ready for analysis. The work follows a simple, clear flow: load → inspect → clean → validate → visualize → export.
 
 ## 🎯 Problems Targeted
 - Missing values
