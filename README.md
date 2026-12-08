@@ -4,12 +4,12 @@
 Author: Syeda Bisma ([@syeda-bisma05](https://github.com/syeda-bisma05))
 
 ## 📌 Project Overview
-This project cleans a messy customer dataset (`customers_messy.csv`, 1,225 rows × 9 columns) so that it becomes reliable and ready for analysis. The work follows a simple, clear flow: load → inspect → clean → validate → visualize → export.
+This project cleans a messy customer dataset (`customers_messy.csv`, bookings_messy.csv, payments_messy.csv) so that it becomes reliable and ready for analysis. The work follows a simple, clear flow: load → inspect → clean → validate → visualize → export.
 
 ## 🎯 Problems Targeted
-- Missing email values
+- Missing values
 - Duplicate rows
-- Duplicate `customer_id` values
+- Duplicate values
 - Inconsistent spellings in the `area` column
 
 ## 🛠️ What the Notebook Does
@@ -22,7 +22,7 @@ This project cleans a messy customer dataset (`customers_messy.csv`, 1,225 rows 
 All results, counts and charts are shown inside the notebook outputs.
 
 ## ⚠️ Error Handling
-File loading and key cleaning steps use `try/except`, so the program shows a clear message instead of crashing (for example, when the CSV file is missing).
+File loading and key cleaning steps use `try/except`, so the program shows a clear message instead of crashing.
 
 ## 🔄 Workflow
 ```mermaid
@@ -42,11 +42,6 @@ sahulat-data-cleaning/
 └── .gitignore
 ```
 
-## ▶️ How to Run
-1. Open the notebook in [Google Colab](https://colab.research.google.com/drive/1JIDHk9Ux6EopBw0H1ZuumFK4RX7ZGB43)
-2. Upload `customers_messy.csv`
-3. Run all cells from top to bottom
-4. The cleaned CSV is exported at the end of the notebook
 
 ## 🧰 Tools Used
 Python, Pandas, Matplotlib, Google Colab
